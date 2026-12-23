@@ -1,0 +1,9 @@
+# Data (download separately from UCI)
+*.data
+*.txt
+*.zip
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+__MACOSX/
